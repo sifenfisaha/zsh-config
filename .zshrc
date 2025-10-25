@@ -168,6 +168,13 @@ alias hack='echo "🔥 Time to code, Sifen!" && nvim'
 alias reload='source ~/.zshrc && echo "Zsh reloaded ⚡"'
 
 
+alias ls='lsd'
+alias lh='lsd -lh'       # long listing with human-readable sizes
+alias la='lsd -a'        # show all including hidden
+alias ll='lsd -lAhF'     # long, all, human-readable, icons
+alias lt='lsd --tree'    # tree view of directories
+
+
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
